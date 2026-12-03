@@ -22,7 +22,6 @@ Sinta-se à vontade para entrar em contato pelo [LinkedIn](https://www.linkedin.
 ## 🌟 **Estatísticas no GitHub**
 
 <div>  
-  <img height="180em" src="https://raw.githubusercontent.com/rodrigao-sp/rodrigao-sp/output/github-stats.svg?v=3" />
   <img height="180em" src="https://raw.githubusercontent.com/rodrigao-sp/rodrigao-sp/output/github-top-langs.svg" />
 </div>
 

@@ -33,9 +33,6 @@ jobs:
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
-      - name: Gerar o cartão de estatísticas
-        run: python3 .github/profile-stats.py
-
       - name: Gerar o cartão de linguagens
         uses: readme-tools/github-readme-stats-action@v1
         with:
