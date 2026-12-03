@@ -22,8 +22,8 @@ Sinta-se à vontade para entrar em contato pelo [LinkedIn](https://www.linkedin.
 ## 🌟 **Estatísticas no GitHub**
 
 <div>  
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=rodrigao-sp&show_icons=true&count_private=true&hide_border=true&title_color=00bfbf&icon_color=00bfbf&text_color=c9d1d9&bg_color=0d1117" /> 
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rodrigao-sp&layout=compact&hide_border=true&title_color=00bfbf&text_color=00bfbf&bg_color=0d1117" />
+  <img height="180em" src="https://raw.githubusercontent.com/rodrigao-sp/rodrigao-sp/output/github-stats.svg" />
+  <img height="180em" src="https://raw.githubusercontent.com/rodrigao-sp/rodrigao-sp/output/github-top-langs.svg" />
 </div>
 
 ---
