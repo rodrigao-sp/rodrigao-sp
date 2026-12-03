@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="750" height="76" viewBox="0 0 750 76" role="img" aria-labelledby="languages">
+  <title id="languages">TypeScript 79.40%, HTML 12.35%, SCSS 3.64%, CSS 2.42%, JavaScript 2.19%</title>
+  <defs><clipPath id="bar"><rect x="12" y="12" width="726" height="9" rx="4"/></clipPath></defs>
+  <rect width="750" height="76" rx="5" fill="#0d1117"/>
+  <g clip-path="url(#bar)"><rect x="12.000" y="12" width="576.444" height="9" fill="#3178c6"/><rect x="588.444" y="12" width="89.661" height="9" fill="#e34c26"/><rect x="678.105" y="12" width="26.426" height="9" fill="#c6538c"/><rect x="704.531" y="12" width="17.569" height="9" fill="#663399"/><rect x="722.101" y="12" width="15.899" height="9" fill="#f1e05a"/></g>
+  <g fill="#00bfbf" font-family="Segoe UI, sans-serif" font-size="16"><circle cx="16.0" cy="38" r="4" fill="#3178c6"/><text x="26.0" y="43">TypeScript</text><text x="26.0" y="64" fill="#c9d1d9">79.40%</text><circle cx="161.2" cy="38" r="4" fill="#e34c26"/><text x="171.2" y="43">HTML</text><text x="171.2" y="64" fill="#c9d1d9">12.35%</text><circle cx="306.4" cy="38" r="4" fill="#c6538c"/><text x="316.4" y="43">SCSS</text><text x="316.4" y="64" fill="#c9d1d9">3.64%</text><circle cx="451.6" cy="38" r="4" fill="#663399"/><text x="461.6" y="43">CSS</text><text x="461.6" y="64" fill="#c9d1d9">2.42%</text><circle cx="596.8" cy="38" r="4" fill="#f1e05a"/><text x="606.8" y="43">JavaScript</text><text x="606.8" y="64" fill="#c9d1d9">2.19%</text></g>
+</svg>
