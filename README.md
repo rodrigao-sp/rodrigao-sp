@@ -22,7 +22,7 @@ Sinta-se à vontade para entrar em contato pelo [LinkedIn](https://www.linkedin.
 ## 🌟 **Estatísticas no GitHub**
 
 <div>  
-  <img height="180em" src="https://raw.githubusercontent.com/rodrigao-sp/rodrigao-sp/output/github-top-langs.svg" />
+  <img height="180em" src="https://raw.githubusercontent.com/rodrigao-sp/rodrigao-sp/output/github-top-langs-compact.svg" alt="Linguagens mais usadas" />
 </div>
 
 ---

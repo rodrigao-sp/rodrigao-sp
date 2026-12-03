@@ -37,8 +37,8 @@ jobs:
         uses: readme-tools/github-readme-stats-action@v1
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&hide_border=true&title_color=00bfbf&text_color=00bfbf&bg_color=0d1117
-          path: dist/github-top-langs.svg
+          options: username=${{ github.repository_owner }}&layout=compact&hide_title=true&hide_border=true&text_color=00bfbf&bg_color=0d1117
+          path: dist/github-top-langs-compact.svg
           token: ${{ github.token }}
 
       - name: Publicar imagens na branch output
