@@ -38,8 +38,11 @@ jobs:
         with:
           card: top-langs
           options: username=${{ github.repository_owner }}&layout=compact&hide_title=true&hide_border=true&text_color=00bfbf&bg_color=0d1117
-          path: dist/github-top-langs-compact.svg
+          path: dist/github-top-langs-source.svg
           token: ${{ github.token }}
+
+      - name: Organizar as linguagens na horizontal
+        run: python3 .github/layout-languages.py
 
       - name: Publicar imagens na branch output
         uses: crazy-max/ghaction-github-pages@v4
